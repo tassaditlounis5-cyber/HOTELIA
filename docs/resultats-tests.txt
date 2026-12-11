@@ -1,0 +1,21 @@
+test_01_home (test_functional.FunctionalTests.test_01_home) ... ok
+test_02_search (test_functional.FunctionalTests.test_02_search) ... ok
+test_03_registration (test_functional.FunctionalTests.test_03_registration) ... ok
+test_04_duplicate_email (test_functional.FunctionalTests.test_04_duplicate_email) ... ok
+test_05_bad_login (test_functional.FunctionalTests.test_05_bad_login) ... ok
+test_06_admin_forbidden (test_functional.FunctionalTests.test_06_admin_forbidden) ... ok
+test_07_booking_total (test_functional.FunctionalTests.test_07_booking_total) ... ok
+test_08_invalid_dates (test_functional.FunctionalTests.test_08_invalid_dates) ... ok
+test_09_capacity (test_functional.FunctionalTests.test_09_capacity) ... ok
+test_10_stock (test_functional.FunctionalTests.test_10_stock) ... ok
+test_11_cancel (test_functional.FunctionalTests.test_11_cancel) ... ok
+test_12_csrf (test_functional.FunctionalTests.test_12_csrf) ... ok
+test_13_admin_create (test_functional.FunctionalTests.test_13_admin_create) ... ok
+test_14_admin_room (test_functional.FunctionalTests.test_14_admin_room) ... ok
+test_15_ownership (test_functional.FunctionalTests.test_15_ownership) ... ok
+test_16_logout (test_functional.FunctionalTests.test_16_logout) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.353s
+
+OK
